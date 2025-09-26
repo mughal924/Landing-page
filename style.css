@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    width: 100%;
+    height: 550px;
+    border: 1px solid black;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/039/860/539/small/ai-generated-seamless-silk-satin-fabric-navy-blue-color-abstract-dark-elegant-background-with-space-for-design-photo.jpg);
+     width: 300%;
+    background-size: cover;
+     background-repeat: no-repeat; 
+}
+.tab-section {
+  display: flex;
+  /* justify-content: center; */
+  gap: 35px;
+  margin-top: 30px;
+}
+a{
+    color: rgb(194, 202, 209);
+}
+i{
+    color: antiquewhite;
+    font-size: 20px;
+     margin-left: 50px;
+}
+.active{
+    margin-left: 150px;
+}
+h1{
+    color: antiquewhite;
+    margin-left: 50px;
+    margin-top:200px;
+    font-size: 50px;
+    font-weight: 400;
+}
+#text{
+    color: antiquewhite;
+    font-size: larger;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+button{
+   background-color: aqua;
+   margin-left: 50px;
+   margin-top: 20px ;
+   height: 30px;
+   width: 100px;
+}
+#gpt{
+    color: black;
+}
+#read{
+    margin-left: 30px;
+}
+.more{
+    border: 1px solid rgb(216, 211, 211);
+    width: 1200px;
+    height: 400px;
+    margin-left: 100px;
+    margin-top: 50px;
+    background-color: aliceblue;
+    position: relative;
+}
+.bold{
+    position: absolute;
+    margin-left: 35px;
+    top: 30px;
+}
+.date{
+    position: absolute;
+    left: 35px;
+    top: 50px;
+}
+.year{
+    position: absolute;
+    left: 35px;
+    top: 70px;
+}
+.author{
+     position: relative;
+     left: 250px;
+     top: 30px;
+}
+#open{
+    position: relative;
+    left: 250px;
+    top: 40px;
+    color: black;
+}
+.about{
+    position: relative;
+    left: 250px;
+    top: 90px;
+}
+.half{
+    position: relative;
+    left: 250px;
+    top: 95px;
+}
+.about-1{
+    position: relative;
+    left: 250px;
+    top:110px ;
+}
+.half-1{
+    position: relative;
+    left: 250px;
+    top: 115px;
+}
+h3{
+    position: relative;
+    left: 250px;
+    top: 150px;
+}
+.about-2{
+    position: relative;
+    left: 250px;
+    top: 170px;
+}
+.half-2{
+    position: relative;
+    left: 250px;
+    top: 175px;
+}
+.about-3{
+    position: relative;
+    left: 250px;
+    top: 190px;
+}
+#previous{
+    color: black;
+    position: relative;
+    left: 10px;
+}
+#next{
+    color: black;
+    position: relative;
+    left: 16px;
+}
